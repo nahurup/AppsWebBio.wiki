@@ -5,9 +5,12 @@
 4. Posiciónate en el directorio deseado y cloná el proyecto (git clone ...).
 5. Instalar las dependencias de node:
 > 	$ cd AppsWebBio
-> 	$ docker run -it --rm --user node --volume ${PWD}:/home/node/app --workdir /home/node/app node:lts-buster npm install
+
+>  	$ docker run -it --rm --user node --volume ${PWD}:/home/node/app --workdir /home/node/app node:lts-buster npm install
+
 6. Levantar el container de desarrollo.
 > 	$ docker-compose up -d
+
 7. Instalar certificados SSL de la carpeta /AppsWebBio/ssl y de [https://drive.google.com/file/d/1w3dyYYX4jv2h70tFfsp2vszgGVm8_bpy/view](https://drive.google.com/file/d/1w3dyYYX4jv2h70tFfsp2vszgGVm8_bpy/view)
 en Windows (Click derecho y instalar)
 8. Instalar los certificados dentro del navegador. Chrome: [https://support.globalsign.com/digital-certificates/digital-certificate-installation/install-client-digital-certificate-windows-using-chrome](https://support.globalsign.com/digital-certificates/digital-certificate-installation/install-client-digital-certificate-windows-using-chrome)

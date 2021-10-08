@@ -25,7 +25,9 @@ en Windows (Click derecho y instalar)
 2. Bajarse el proyecto. (git clone ...).
 3. Instalar las dependencias de node:
 > 	$ cd appweb
+
 > 	$ docker run -it --rm --user node --volume ${PWD}:/home/node/app --workdir /home/node/app node:lts-buster npm install
+
 4. Levantar el container de desarrollo.
 > 	$ docker-compose up -d
 5. Acceder a la aplicación con el browser en la dirección localhost:4200

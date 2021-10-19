@@ -30,4 +30,4 @@ en Windows (Click derecho y instalar)
 
 4. Levantar el container de desarrollo.
 > 	$ docker-compose up -d
-5. Acceder a la aplicación con el browser en la dirección localhost:4200
+5. Acceder a la aplicación con el browser en la dirección localhost:4200 
